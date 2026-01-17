@@ -1,0 +1,9 @@
+name: contextual_life_flow_butler_client
+description: Serverpod generated client for Contextual LifeFlow Butler
+publish_to: 'none'
+version: 0.0.1
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+dependencies:
+  serverpod_client: 3.2.2
+  serverpod_auth_client: 3.2.2

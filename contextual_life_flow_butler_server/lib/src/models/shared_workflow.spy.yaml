@@ -1,0 +1,7 @@
+class: SharedWorkflow
+table: shared_workflow
+fields:
+  originalWorkflowId: int
+  sharedByUserId: int
+  sharedWithUserId: int
+  permission: String

@@ -1,0 +1,6 @@
+enum: WorkflowTriggerType
+values:
+  - time
+  - location
+  - manual
+  - appEvent

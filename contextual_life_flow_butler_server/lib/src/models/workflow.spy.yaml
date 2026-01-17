@@ -1,0 +1,14 @@
+class: Workflow
+table: workflow
+fields:
+  name: String
+  ownerId: int
+  # Relation to User via ownerId
+  isEnabled: bool
+  description: String?
+  triggerType: WorkflowTriggerType
+  triggerConfigJson: String
+  actionsJson: String
+  createdAt: DateTime
+  updatedAt: DateTime
+  isPublic: bool

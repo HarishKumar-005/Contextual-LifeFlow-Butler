@@ -1,0 +1,10 @@
+execution:
+  - runManualTrigger:
+  - logScheduledExecution:
+  - getRecentLogs:
+  - monitorUpdates:
+workflow:
+  - createWorkflow:
+  - updateWorkflow:
+  - deleteWorkflow:
+  - getWorkflows:

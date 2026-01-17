@@ -1,0 +1,16 @@
+services:
+  postgres:
+    image: postgres:15
+    container_name: serverpod_postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_DB: serverpod
+    ports:
+      - "5432:5432"
+    volumes:
+      - serverpod_data:/var/lib/postgresql/data
+
+volumes:
+  serverpod_data:

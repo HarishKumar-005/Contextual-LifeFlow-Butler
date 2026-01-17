@@ -1,0 +1,18 @@
+# Serverpod Production Configuration (placeholder)
+# For hackathon, we only use development mode
+
+apiServer:
+  port: 8080
+  publicHost: localhost
+  publicPort: 8080
+  publicScheme: http
+
+database:
+  host: localhost
+  port: 5432
+  name: serverpod
+  user: postgres
+  password: postgres
+
+redis:
+  enabled: false

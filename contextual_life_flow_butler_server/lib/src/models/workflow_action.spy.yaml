@@ -1,0 +1,5 @@
+class: WorkflowAction
+fields:
+  type: String
+  config: String
+  delaySeconds: int?

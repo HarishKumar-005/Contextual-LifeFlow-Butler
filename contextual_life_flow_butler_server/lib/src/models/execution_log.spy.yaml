@@ -1,0 +1,9 @@
+class: ExecutionLog
+table: execution_log
+fields:
+  workflowId: int
+  ownerId: int
+  triggerType: WorkflowTriggerType
+  status: String
+  output: String
+  executedAt: DateTime
