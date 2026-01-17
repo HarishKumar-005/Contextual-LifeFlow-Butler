@@ -226,7 +226,7 @@ This is the experience we've built.
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/yourusername/contextual-lifeflow-butler.git
+https://github.com/HarishKumar-005/Contextual-LifeFlow-Butler.git
 cd contextual-lifeflow-butler
 ```
 
@@ -353,12 +353,6 @@ We built this with real Android APIs, a proper backend, and a user experience de
 When you create "Work Mode" and set it for 9 AM, your phone will genuinely silence itself at 9 AM. That's the promise, and that's what the code delivers.
 
 We hope this project demonstrates not just technical capability, but thoughtful product design — automation that respects your attention, your privacy, and your time.
-
----
-
-## License
-
-MIT License. See [LICENSE](LICENSE) for details.
 
 ---
 
